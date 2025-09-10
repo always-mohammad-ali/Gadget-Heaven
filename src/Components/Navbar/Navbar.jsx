@@ -31,13 +31,13 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-white text-black rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <NavLink to='/'>
+              <NavLink to='/'  className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Home
               </NavLink>
-              <NavLink to='/statistics'>
+              <NavLink to='/statistics' className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Statistics
               </NavLink>
-              <NavLink to='/dashboard'>
+              <NavLink to='/dashboard' className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Dashboard
               </NavLink>
             </ul>
@@ -45,14 +45,14 @@ const Navbar = () => {
           <a className="btn btn-ghost text-xl">Gadget Heaven</a>
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1">
-            <NavLink to='/'>
+          <ul className="menu menu-horizontal px-1 gap-8">
+            <NavLink to='/'  className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Home
               </NavLink>
-              <NavLink to='/statistics'>
+              <NavLink to='/statistics' className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Statistics
               </NavLink>
-              <NavLink to='/dashboard'>
+              <NavLink to='/dashboard' className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Dashboard
               </NavLink>
           </ul>
