@@ -1,70 +1,74 @@
-import React from "react";
+
+import { FaCartArrowDown } from "react-icons/fa";
+import { CiHeart } from "react-icons/ci";
+import { NavLink } from "react-router-dom";
 
 const Navbar = () => {
+    
   return (
-   <div className="bg-white pt-1"> 
-    <div className="navbar  text-black shadow-sm  mt-5">
-      <div className="navbar-start">
-        <div className="dropdown">
-          <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-5 w-5"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
+    <div className="pt-1 w-5/6 mx-auto">
+      <div className="navbar  text-black shadow-sm  mt-5">
+        <div className="navbar-start">
+          <div className="dropdown">
+            <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                className="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                {" "}
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />{" "}
+              </svg>
+            </div>
+            <ul
+              tabIndex={0}
+              className="menu menu-sm dropdown-content bg-white text-black rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              {" "}
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                d="M4 6h16M4 12h8m-8 6h16"
-              />{" "}
-            </svg>
+              <NavLink to='/'>
+                Home
+              </NavLink>
+              <NavLink to='/statistics'>
+                Statistics
+              </NavLink>
+              <NavLink to='/dashboard'>
+                Dashboard
+              </NavLink>
+            </ul>
           </div>
-          <ul
-            tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-          >
-            <li>
-              <a>Item 1</a>
-            </li>
-            <li>
-              <a>Parent</a>
-              <ul className="p-2">
-                <li>
-                  <a>Submenu 1</a>
-                </li>
-                <li>
-                  <a>Submenu 2</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a>Item 3</a>
-            </li>
+          <a className="btn btn-ghost text-xl">Gadget Heaven</a>
+        </div>
+        <div className="navbar-center hidden lg:flex">
+          <ul className="menu menu-horizontal px-1">
+            <NavLink to='/'>
+                Home
+              </NavLink>
+              <NavLink to='/statistics'>
+                Statistics
+              </NavLink>
+              <NavLink to='/dashboard'>
+                Dashboard
+              </NavLink>
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl">Gadget Heaven</a>
+        <div className="navbar-end">
+          <a className="btn mr-3">
+            {" "}
+            <FaCartArrowDown />{" "}
+          </a>
+          <a className="btn">
+            {" "}
+            <CiHeart />{" "}
+          </a>
+
+        </div>
       </div>
-      <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">
-          <li>
-            <a>Home</a>
-          </li>
-          <li>
-            <a href="">Statistics</a>
-          </li>
-          <li>
-            <a>Dashboard</a>
-          </li>
-        </ul>
-      </div>
-      <div className="navbar-end">
-        <a className="btn">Button</a>
-      </div>
-    </div>
     </div>
   );
 };

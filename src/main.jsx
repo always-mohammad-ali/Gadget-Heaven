@@ -7,6 +7,8 @@ import Navbar from "./Components/Navbar/Navbar";
 import Root from "./Components/Root/Root";
 import ErrorPage from "./Components/ErroPage/ErrorPage";
 import Home from "./Components/Home/Home";
+import Statistics from "./Components/Statistics/Statistics";
+import Dashboard from "./Components/Dashboard/Dashboard";
 
 const router = createBrowserRouter([
   {
@@ -17,6 +19,14 @@ const router = createBrowserRouter([
       {
         path:"/",
         element:<Home></Home>
+      },
+      {
+        path:"/statistics",
+        element:<Statistics></Statistics>
+      },
+      {
+        path:"/dashboard",
+        element:<Dashboard></Dashboard>
       }
     ]
   },
