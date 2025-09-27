@@ -2,13 +2,13 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <div>
-        <div className="w-3/4 mx-auto text-center text-black ">
+    <div className="w-11/12 mx-auto">
+        <div className=" mx-auto text-center text-black ">
             <h1 className="text-5xl font-semibold">Gadget Heaven</h1>
             <p className="text-lg text-gray-500 my-6 font-semibold">Leading the way in cutting-edge technology and innovation.</p>
         </div>
 
-        <hr className=" w-3/4 mx-auto border-1 border-black" />
+        <hr className="w-11/12 mx-auto border-1 border-black" />
 
       <footer className="footer sm:footer-horizontal bg-white text-black p-10 w-5/6 mx-auto">
         <aside>

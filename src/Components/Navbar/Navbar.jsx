@@ -6,7 +6,7 @@ import { NavLink } from "react-router-dom";
 const Navbar = () => {
     
   return (
-    <div className="pt-1 w-5/6 mx-auto">
+    <div className="pt-1 w-11/12 mx-auto">
       <div className="navbar  text-black shadow-sm  mt-5">
         <div className="navbar-start">
           <div className="dropdown">
@@ -31,7 +31,7 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-white text-black rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <NavLink to='/'  className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
+              <NavLink to='/home'  className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>
                 Home
               </NavLink>
               <NavLink to='/statistics' className={ ({isActive}) => isActive ? 'font-bold text-lg' : "text-lg"}>

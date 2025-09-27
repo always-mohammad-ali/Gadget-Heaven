@@ -1,8 +1,9 @@
- [
+[
 {
+"id":1,
 "product_id": "LAP001",
 "product_title": "Dell XPS 13 Plus",
-"product_image": "https://i.ibb.co.com/Kpqrwbh0/lap1.jpg",
+"product_image": "https://i.ibb.co.com/PvYLLHtn/lap1.jpg",
 "category": "Laptop",
 "price": 1299.99,
 "description": "Ultra-thin 13-inch laptop with Intel Core i7 processor, featuring a stunning InfinityEdge display and premium build quality.",
@@ -22,9 +23,10 @@
 "color_options": ["Space Gray", "Silver"]
 },
 {
+"id":1,
 "product_id": "LAP002",
 "product_title": "HP Spectre x360 14",
-"product_image": "https://i.ibb.co.com/R4y4D6wn/lap2.jpg",
+"product_image": "https://i.ibb.co.com/W4VvzZRV/imac2.jpg",
 "category": "Laptop",
 "price": 1149.99,
 "description": "Convertible 2-in-1 laptop with 360-degree hinge, perfect for work and creativity with touch screen support.",
@@ -44,9 +46,10 @@
 "color_options": ["Nightfall Black", "Natural Silver"]
 },
 {
+  "id":1,
 "product_id": "LAP003",
 "product_title": "ASUS ROG Strix G15",
-"product_image": "https://i.ibb.co.com/84gqdZ1X/lap3.jpg",
+"product_image": "https://i.ibb.co.com/s9rKBYtb/lap3.jpg",
 "category": "Laptop",
 "price": 1599.99,
 "description": "High-performance gaming laptop with RGB keyboard and powerful graphics for immersive gaming experience.",
@@ -66,9 +69,10 @@
 "color_options": ["Eclipse Gray", "Electric Blue"]
 },
 {
+  "id":1,
 "product_id": "LAP004",
 "product_title": "Lenovo ThinkPad X1 Carbon",
-"product_image": "https://i.ibb.co.com/xK0ZfmRh/lap4.jpg",
+"product_image": "https://i.ibb.co.com/4RXBX8mQ/lap4.jpg",
 "category": "Laptop",
 "price": 1899.99,
 "description": "Business-grade ultrabook with military-spec durability and exceptional keyboard for productivity professionals.",
@@ -88,9 +92,10 @@
 "color_options": ["Black", "Silver"]
 },
 {
+  "id":1,
 "product_id": "LAP005",
 "product_title": "Acer Swift 3",
-"product_image": "https://i.ibb.co.com/fwF5gBx/lap5.jpg",
+"product_image": "https://i.ibb.co.com/Gvfg6xnq/lap5.jpg",
 "category": "Laptop",
 "price": 649.99,
 "description": "Affordable yet powerful laptop perfect for students and everyday computing with all-day battery life.",
@@ -110,9 +115,10 @@
 "color_options": ["Silver", "Steam Blue"]
 },
 {
+  "id":1,
 "product_id": "LAP006",
 "product_title": "MSI Creator Z16P",
-"product_image": "https://i.ibb.co.com/5h74TySP/lap6.jpg",
+"product_image": "https://i.ibb.co.com/vCHDmcW7/lap6.jpg",
 "category": "Laptop",
 "price": 2299.99,
 "description": "Professional creator laptop with 4K display and powerful GPU for content creation, video editing, and design work.",
@@ -132,9 +138,10 @@
 "color_options": ["Lunar Gray"]
 },
 {
+  "id":2,
 "product_id": "MAC001",
 "product_title": "MacBook Air M3",
-"product_image": "https://i.ibb.co.com/8LhXBY5K/imac1.jpg",
+"product_image": "https://i.ibb.co.com/yFGjBZj7/imac1.jpg",
 "category": "macbook",
 "price": 1099.99,
 "description": "Ultra-thin and lightweight laptop powered by Apple's M3 chip, featuring exceptional performance and all-day battery life.",
@@ -154,9 +161,10 @@
 "color_options": ["Space Gray", "Silver", "Starlight", "Midnight"]
 },
 {
+  "id":2,
 "product_id": "MAC002",
 "product_title": "MacBook Pro 14-inch M3 Pro",
-"product_image": "https://i.ibb.co.com/R4y4D6wn/lap2.jpg",
+"product_image": "https://i.ibb.co.com/W4VvzZRV/imac2.jpg",
 "category": "macbook",
 "price": 1999.99,
 "description": "Professional laptop with M3 Pro chip, stunning Liquid Retina XDR display, and advanced connectivity for demanding workflows.",
@@ -176,9 +184,10 @@
 "color_options": ["Space Gray", "Silver", "Space Black"]
 },
 {
+  "id":2,
 "product_id": "MAC003",
 "product_title": "MacBook Pro 16-inch M3 Max",
-"product_image": "https://i.ibb.co.com/9mhW5QNW/imac4.jpg",
+"product_image": "https://i.ibb.co.com/PZWcgKz9/imac4.jpg",
 "category": "macbook",
 "price": 3499.99,
 "description": "Ultimate professional laptop with M3 Max chip, massive performance, and largest MacBook display for intensive tasks.",
@@ -198,9 +207,10 @@
 "color_options": ["Space Black", "Silver"]
 },
 {
+  "id":2,
 "product_id": "MAC004",
 "product_title": "MacBook Air M2",
-"product_image": "https://i.ibb.co.com/PvT0TXjs/imac5.jpg",
+"product_image": "https://i.ibb.co.com/DgQBsqZK/imac5.jpg",
 "category": "macbook",
 "price": 999.99,
 "description": "Previous-generation MacBook Air with M2 chip, offering excellent performance and value for everyday computing needs.",
@@ -220,9 +230,10 @@
 "color_options": ["Space Gray", "Silver", "Starlight", "Midnight"]
 },
 {
+  "id":2,
 "product_id": "MAC005",
 "product_title": "MacBook Pro 14-inch M3",
-"product_image": "https://i.ibb.co.com/V0DQBmDr/imac6.jpg",
+"product_image": "https://i.ibb.co.com/dsM5Xdv9/imac6.jpg",
 "category": "macbook",
 "price": 1599.99,
 "description": "Entry-level 14-inch MacBook Pro with base M3 chip, combining portability with professional features and performance.",
@@ -242,9 +253,10 @@
 "color_options": ["Space Gray", "Silver"]
 },
 {
+  "id":3,
 "product_id": "IPH001",
 "product_title": "iPhone 15 Pro Max",
-"product_image": "https://i.ibb.co.com/qFM8pCYR/iphone1.jpg",
+"product_image": "https://i.ibb.co.com/tTy2KFRr/android4.jpg",
 "category": "iphone",
 "price": 1199.99,
 "description": "The ultimate iPhone with titanium design, A17 Pro chip, advanced Pro camera system with 5x telephoto zoom, and Action Button for customizable shortcuts.",
@@ -270,9 +282,10 @@
 "storage_options": ["256GB", "512GB", "1TB"]
 },
 {
+  "id":3,
 "product_id": "IPH002",
 "product_title": "iPhone 15 Pro",
-"product_image": "https://i.ibb.co.com/NgP7yYwm/iphone2.jpg",
+"product_image": "https://i.ibb.co.com/G43G6v53/android6.jpg",
 "category": "iphone",
 "price": 999.99,
 "description": "Pro iPhone with titanium build, A17 Pro performance, advanced camera system with 3x telephoto, and programmable Action Button.",
@@ -298,9 +311,10 @@
 "storage_options": ["128GB", "256GB", "512GB", "1TB"]
 },
 {
+  "id":3,
 "product_id": "IPH003",
 "product_title": "iPhone 15",
-"product_image": "https://i.ibb.co.com/2x1dP6Z/iphone3.jpg",
+"product_image": "https://i.ibb.co.com/qM1vkcQz/iphone3.jpg",
 "category": "iphone",
 "price": 799.99,
 "description": "The new standard iPhone with Dynamic Island, A16 Bionic chip, upgraded camera system, and USB-C connectivity in beautiful colors.",
@@ -326,9 +340,10 @@
 "storage_options": ["128GB", "256GB", "512GB"]
 },
 {
+  "id":3,
 "product_id": "IPH004",
 "product_title": "iPhone 15 Plus",
-"product_image": "https://i.ibb.co.com/xSRxkSLF/iphone4.jpg",
+"product_image": "https://i.ibb.co.com/rSMWWWw/iphone4.jpg",
 "category": "iphone",
 "price": 899.99,
 "description": "Large-screen iPhone with 6.7-inch display, A16 Bionic performance, and all-day battery life for immersive experiences.",
@@ -355,9 +370,10 @@
 },
 
 {
+  "id":4,
 "product_id": "AND001",
 "product_title": "Samsung Galaxy S24 Ultra",
-"product_image": "https://i.ibb.co.com/jY5m2m1/android1.jpg",
+"product_image": "https://i.ibb.co.com/h1Zr1X9B/android1.jpg",
 "category": "Android phone",
 "price": 1199.99,
 "description": "Flagship Android smartphone with S Pen, exceptional camera system, and premium titanium build.",
@@ -377,10 +393,11 @@
 "color_options": ["Titanium Gray", "Titanium Black", "Titanium Violet", "Titanium Yellow"]
 },
 {
+  "id":4,
 "product_id": "AND002",
 "product_title": "Google Pixel 8 Pro",
-"product_image": "https://i.ibb.co.com/tTgm6V1V/android2.jpg",
-"category": "Android phone",
+"product_image": "https://i.ibb.co.com/ksVxSPVk/android2.jpg",
+"category": "Android",
 "price": 999.99,
 "description": "Pure Android experience with AI-powered photography, advanced computational features, and Google's latest Tensor chip.",
 "specifications": [
@@ -399,9 +416,10 @@
 "color_options": ["Obsidian", "Porcelain", "Bay"]
 },
 {
+  "id":4,
 "product_id": "AND003",
 "product_title": "OnePlus 12",
-"product_image": "https://i.ibb.co.com/Vcw35kcP/android3.jpg",
+"product_image": "https://i.ibb.co.com/d03mRMqG/android3.jpg",
 "category": "Android phone",
 "price": 799.99,
 "description": "Flagship killer with ultrafast charging, smooth 120Hz display, and flagship-level performance at competitive price.",
@@ -421,10 +439,11 @@
 "color_options": ["Silky Black", "Flowy Emerald"]
 },
 {
+  "id":4,
 "product_id": "AND004",
 "product_title": "Xiaomi 14 Ultra",
-"product_image": "https://i.ibb.co.com/cS5G5GY3/android4.jpg",
-"category": "Android phone",
+"product_image": "https://i.ibb.co.com/tTy2KFRr/android4.jpg",
+"category": "Android",
 "price": 1099.99,
 "description": "Photography-focused flagship with Leica-tuned cameras, premium materials, and cutting-edge performance.",
 "specifications": [
@@ -443,10 +462,11 @@
 "color_options": ["Black", "White"]
 },
 {
+  "id":4,
 "product_id": "AND005",
 "product_title": "Nothing Phone (2a)",
-"product_image": "https://i.ibb.co.com/hJ8H211Z/android5.jpg",
-"category": "Android phone",
+"product_image": "https://i.ibb.co.com/JwbNqq1H/android5.jpg",
+"category": "Android",
 "price": 349.99,
 "description": "Unique transparent design smartphone with Glyph Interface, offering distinctive aesthetics and clean Android experience.",
 "specifications": [
@@ -465,10 +485,11 @@
 "color_options": ["Milk", "Black"]
 },
 {
+  "id":4,
 "product_id": "AND006",
 "product_title": "Sony Xperia 1 VI",
-"product_image": "https://i.ibb.co.com/DHNpWYFz/android6.jpg",
-"category": "Android phone",
+"product_image": "https://i.ibb.co.com/G43G6v53/android6.jpg",
+"category": "Android",
 "price": 1399.99,
 "description": "Professional-grade smartphone with 4K display, advanced camera controls, and multimedia features for creators.",
 "specifications": [
@@ -487,6 +508,7 @@
 "color_options": ["Black", "Khaki Green", "Platinum Silver"]
 },
 {
+  "id":5,
 "product_id": "ACC001",
 "product_title": "Anker PowerCore 10000 PD",
 "product_image": "https://i.ibb.co.com/BHH1qjJW/acc2.jpg",
@@ -509,6 +531,7 @@
 "color_options": ["Black", "White"]
 },
 {
+  "id":5,
 "product_id": "ACC002",
 "product_title": "Logitech MX Master 3S",
 "product_image": "https://i.ibb.co.com/zV3LyVW9/acc3.jpg",
@@ -531,6 +554,7 @@
 "color_options": ["Graphite", "Pale Gray", "Rose"]
 },
 {
+  "id":5,
 "product_id": "ACC003",
 "product_title": "Belkin 3-in-1 Wireless Charger",
 "product_image": "https://i.ibb.co.com/LhQ8Mk46/acc4.jpg",
@@ -553,6 +577,7 @@
 "color_options": ["White", "Black"]
 },
 {
+  "id":5,
 "product_id": "ACC004",
 "product_title": "SteelSeries Arctis Nova 7",
 "product_image": "https://i.ibb.co.com/yBk44TR2/acc6.jpg",
@@ -576,10 +601,11 @@
 },
 
 {
+  "id":6,
 "product_id": "SW001",
 "product_title": "Apple Watch Series 9",
-"product_image": "https://i.ibb.co.com/5g09B56d/sw1.jpg",
-"category": "smart watches",
+"product_image": "https://i.ibb.co.com/HjVsJBS/sw1.jpg",
+"category": "smartWatches",
 "price": 399.99,
 "description": "Advanced smartwatch with bright Always-On display, health monitoring, and seamless iPhone integration.",
 "specifications": [
@@ -598,10 +624,11 @@
 "color_options": ["Midnight", "Starlight", "Silver", "Product Red", "Pink"]
 },
 {
+  "id":6,
 "product_id": "SW002",
 "product_title": "Samsung Galaxy Watch6 Classic",
-"product_image": "https://i.ibb.co.com/fz4GRP7P/sw3.jpg",
-"category": "smart watches",
+"product_image": "https://i.ibb.co.com/whhkwbs2/sw3.jpg",
+"category": "smartWatches",
 "price": 429.99,
 "description": "Premium Android smartwatch with rotating bezel navigation, comprehensive health tracking, and elegant design.",
 "specifications": [
@@ -620,10 +647,11 @@
 "color_options": ["Black", "Silver"]
 },
 {
+  "id":6,
 "product_id": "SW003",
 "product_title": "Garmin Fenix 7X Sapphire",
-"product_image": "https://i.ibb.co.com/1GFLVrfQ/sw4.jpg",
-"category": "smart watches",
+"product_image": "https://i.ibb.co.com/2056VzCJ/sw4.jpg",
+"category": "smartWatches",
 "price": 899.99,
 "description": "Rugged GPS smartwatch for outdoor adventures with solar charging, detailed mapping, and multi-sport features.",
 "specifications": [
@@ -641,32 +669,12 @@
 "warranty": "1 Year",
 "color_options": ["Carbon Gray DLC", "Mineral Blue"]
 },
-{
-      "product_id": "ACC004",
-      "product_title": "SteelSeries Arctis Nova 7",
-      "product_image": "https://i.ibb.co.com/RTSDCd8B/sw5.jpg",
-      "category": "accessories",
-      "price": 179.99,
-      "description": "Premium wireless gaming headset with lossless 2.4GHz connection, spatial audio, and all-day comfort.",
-      "specifications": [
-        "2.4GHz Wireless Connection",
-        "38-hour Battery Life",
-        "360° Spatial Audio",
-        "ClearCast Gen 2 Microphone",
-        "Memory Foam Ear Cushions",
-        "Multi-Platform Compatibility",
-        "Weight: 11.64 oz"
-      ],
-      "availability": true,
-      "rating": 4.3,
-      "brand": "SteelSeries",
-      "warranty": "1 Year",
-      "color_options": ["Black", "White"]
-    },
+
     {
+      "id":5,
       "product_id": "ACC005",
       "product_title": "Razer DeathAdder V3 Pro",
-      "product_image": "https://i.ibb.co.com/XftDRdDq/sw6.jpg",
+      "product_image": "https://i.ibb.co.com/Df9v0j99/sw6.jpg",
       "category": "accessories",
       "price": 149.99,
       "description": "Ultra-lightweight wireless gaming mouse with Focus Pro sensor, ultra-fast polling rate, and ergonomic design.",
